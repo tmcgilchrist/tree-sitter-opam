@@ -81,7 +81,7 @@ jobs:
           tree-sitter-ref: ${{env.TREE_SITTER_VERSION}}
 
       - name: Parse example files
-        uses: tree-sitter/parse-action@v4
+        uses: tree-sitter/parse-action@v5
         with:
           files: |-
             test/example.opam
